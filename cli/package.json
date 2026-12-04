@@ -4,5 +4,5 @@
   "private": true,
   "type": "module",
   "bin": {"plaintext": "./plaintext.mjs"},
-  "dependencies": {"viem": "^2.55.0"}
+  "dependencies": {"viem": "^2.58.8"}
 }
